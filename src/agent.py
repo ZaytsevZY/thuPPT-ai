@@ -212,7 +212,7 @@ def run():
 
     # 交互：获取用户输入
     print("\n" + "=" * 60)
-    print("请输入 PPT 的主题或大纲（输入空行结束）：")
+    print("请输入 PPT 的主题或大纲（输入空行结束，需要两次enter）：")
     print("=" * 60)
 
     lines = []
@@ -233,7 +233,7 @@ def run():
     user_input = "\n".join(lines)
 
     # 阶段 1：生成大纲
-    print("\n正在调用 Kimi K2.5 生成大纲（首次调用可能需要 10-30 秒）...")
+    print("\n正在调用 Kimi K2.5 生成大纲（一句话的提示词约耗时2-5分钟）...")
     outline = llm.generate_outline(user_input, page_types)
 
     print("\n生成的大纲如下：")
