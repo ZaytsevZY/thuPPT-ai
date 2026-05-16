@@ -2,5 +2,6 @@
 /.claude
 /.venv
 /output
-/副本ppt参考模板.pptx
+*.ppt
+*.pptx
 /清华ppt参考

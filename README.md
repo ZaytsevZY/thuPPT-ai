@@ -20,7 +20,11 @@ export MOONSHOT_API_KEY='your-moonshot-api-key'
 
 API Key 在 [Kimi 开放平台](https://platform.moonshot.cn/) 获取。
 
-### 3. 运行
+### 3. 放置模板文件
+
+将 `ppt参考模板.pptx` 复制到项目根目录（该文件在 `.gitignore` 中，需要手动获取）。
+
+### 4. 运行
 
 ```bash
 cd src
