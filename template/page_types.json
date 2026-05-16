@@ -1,0 +1,419 @@
+[
+  {
+    "page_index": 1,
+    "page_type": "cover",
+    "description": "封面页：顶部紫色线 + 右上校徽 + 中部作者日期 + 底部大标题",
+    "source_slide": 1,
+    "slots": {
+      "slot.title": {
+        "role": "PPT主标题",
+        "max_chars": 30,
+        "example": "2025年新上岗班主任、辅导员培训开班报告"
+      },
+      "slot.author+date": {
+        "role": "作者姓名和日期",
+        "max_chars": 25,
+        "example": "白本锋/n 2025年8月13日"
+      }
+    },
+    "locked": ["locked.line", "locked.logo"]
+  },
+  {
+    "page_index": 2,
+    "page_type": "toc",
+    "description": "目录页：渐变背景图 + 左上图标 + 4个目录条目（第1条高亮）",
+    "source_slide": 2,
+    "slots": {
+      "slot.目录1高亮": {
+        "role": "第1条目录（高亮）",
+        "max_chars": 15,
+        "example": "坚持把立德树人作为根本任务"
+      },
+      "slot.目录序号1高亮": {
+        "role": "第1条序号",
+        "max_chars": 2,
+        "example": "一",
+        "auto_fill": true
+      },
+      "slot.目录2": {
+        "role": "第2条目录",
+        "max_chars": 15,
+        "example": "坚持把教书育人放在首位"
+      },
+      "slot.目录序号2": {
+        "role": "第2条序号",
+        "max_chars": 2,
+        "example": "二",
+        "auto_fill": true
+      },
+      "slot.目录3": {
+        "role": "第3条目录",
+        "max_chars": 15,
+        "example": "当前面临的挑战"
+      },
+      "slot.目录序号3": {
+        "role": "第3条序号",
+        "max_chars": 2,
+        "example": "三",
+        "auto_fill": true
+      },
+      "slot.目录4": {
+        "role": "第4条目录",
+        "max_chars": 15,
+        "example": "工作要求与要点"
+      },
+      "slot.目录序号4": {
+        "role": "第4条序号",
+        "max_chars": 2,
+        "example": "四",
+        "auto_fill": true
+      }
+    },
+    "locked": ["locked.timg-1-03.jpg", "locked.rec", "locked.txt1"]
+  },
+  {
+    "page_index": 3,
+    "page_type": "content_4text",
+    "description": "内容页：标题 + 4段正文 + 右下装饰图",
+    "source_slide": 3,
+    "slots": {
+      "slot.title": {
+        "role": "页面标题",
+        "max_chars": 20,
+        "example": "坚持把立德树人作为根本任务"
+      },
+      "slot.text1": {
+        "role": "正文第1段（宽9.7英寸）",
+        "max_chars": 80,
+        "example": "我国高等教育肩负着培养德智体美全面发展的社会主义事业建设者和接班人的重大任务"
+      },
+      "slot.text2": {
+        "role": "正文第2段（宽12.3英寸）",
+        "max_chars": 100,
+        "example": "要全面贯彻党的教育方针，落实立德树人根本任务，发展素质教育"
+      },
+      "slot.text3": {
+        "role": "正文第3段（宽12.3英寸）",
+        "max_chars": 80,
+        "example": "要把立德树人的成效作为检验学校一切工作的根本标准"
+      },
+      "slot.text4": {
+        "role": "正文第4段（宽12.3英寸，最高1.7英寸）",
+        "max_chars": 120,
+        "example": "我们要建成的教育强国，是中国特色社会主义教育强国"
+      },
+      "slot.pic1": {
+        "role": "装饰/配图",
+        "type": "image"
+      }
+    },
+    "locked": []
+  },
+  {
+    "page_index": 4,
+    "page_type": "content_image_text",
+    "description": "内容页：标题 + 副标题 + 左侧正文+图片 + 右侧大段文字",
+    "source_slide": 4,
+    "slots": {
+      "slot.title1": {
+        "role": "页面标题",
+        "max_chars": 20,
+        "example": "坚持把立德树人作为根本任务"
+      },
+      "slot.second-title": {
+        "role": "副标题/总结语",
+        "max_chars": 30,
+        "example": "坚持把立德树人作为根本任务，着力培养堪当民族复兴大任的时代新人"
+      },
+      "slot.pic1-text": {
+        "role": "图片上方文字",
+        "max_chars": 80,
+        "example": "我们要建设的世界一流大学是中国特色社会主义的一流大学"
+      },
+      "slot.text1": {
+        "role": "右侧大段正文（宽6.8英寸）",
+        "max_chars": 200,
+        "example": "学校坚持高素质、多层次、多样化、创造性的人才目标"
+      },
+      "slot.pic1": {
+        "role": "左侧图片",
+        "type": "image"
+      }
+    },
+    "locked": ["locked.pic1-text-background", "locked.rec1"]
+  },
+  {
+    "page_index": 5,
+    "page_type": "content_qa_3col",
+    "description": "内容页：标题 + 3组问答式（标签+正文），从上到下排列",
+    "source_slide": 5,
+    "slots": {
+      "slot.title1": {
+        "role": "页面标题",
+        "max_chars": 20,
+        "example": "清华大学的育人使命"
+      },
+      "slot.sub_title1": {
+        "role": "第1组标签",
+        "max_chars": 8,
+        "example": "培养什么人"
+      },
+      "slot.sub1-text1": {
+        "role": "第1组正文",
+        "max_chars": 100,
+        "example": "德智体美劳全面发展的社会主义合格建设者和可靠接班人"
+      },
+      "slot.sub2-title1": {
+        "role": "第2组标签",
+        "max_chars": 8,
+        "example": "为谁培养人"
+      },
+      "slot.sub2-text1": {
+        "role": "第2组正文",
+        "max_chars": 100,
+        "example": "四个服务：为人民服务，为中国共产党治国理政服务"
+      },
+      "slot.sub3-title1": {
+        "role": "第3组标签",
+        "max_chars": 8,
+        "example": "如何培养人"
+      },
+      "slot.sub3-text1": {
+        "role": "第3组正文",
+        "max_chars": 100,
+        "example": "三位一体（价值塑造、能力培养、知识传授）"
+      }
+    },
+    "locked": []
+  },
+  {
+    "page_index": 6,
+    "page_type": "content_image_quote",
+    "description": "内容页：标题 + 左侧大图 + 右侧正文 + 底部引言标签",
+    "source_slide": 6,
+    "slots": {
+      "slot.title1": {
+        "role": "页面标题",
+        "max_chars": 25,
+        "example": "长期探索的清华答案"
+      },
+      "slot.sub-text1": {
+        "role": "右侧主要正文（宽6.1英寸）",
+        "max_chars": 200,
+        "example": "清华大学诞生于国家和民族危难之际，成长于国家和民族奋进之中"
+      },
+      "slot.sub-title": {
+        "role": "引言/口号标签",
+        "max_chars": 15,
+        "example": "与祖国共进 与时代同行"
+      },
+      "slot.pic1-text1": {
+        "role": "图片说明文字",
+        "max_chars": 30,
+        "example": "习近平总书记在清华大学考察并发表重要讲话"
+      },
+      "slot.pic1": {
+        "role": "左侧大图",
+        "type": "image"
+      }
+    },
+    "locked": ["locked.icon", "slot.pic1-text1-background"]
+  },
+  {
+    "page_index": 7,
+    "page_type": "toc",
+    "description": "目录页变体：背景图 + 4个目录条目（第2条高亮）",
+    "source_slide": 7,
+    "slots": {
+      "slot.目录1": {
+        "role": "第1条目录",
+        "max_chars": 15
+      },
+      "slot.目录序号1": {
+        "role": "第1条序号",
+        "max_chars": 2,
+        "auto_fill": true
+      },
+      "slot.目录2高亮": {
+        "role": "第2条目录（高亮）",
+        "max_chars": 15
+      },
+      "slot.目录序号2高亮": {
+        "role": "第2条序号",
+        "max_chars": 2,
+        "auto_fill": true
+      },
+      "slot.目录3": {
+        "role": "第3条目录",
+        "max_chars": 15
+      },
+      "slot.目录序号3": {
+        "role": "第3条序号",
+        "max_chars": 2,
+        "auto_fill": true
+      },
+      "slot.目录4": {
+        "role": "第4条目录",
+        "max_chars": 15
+      },
+      "slot.目录序号4": {
+        "role": "第4条序号",
+        "max_chars": 2,
+        "auto_fill": true
+      }
+    },
+    "locked": ["locked.background", "locked.icon", "locked.title"]
+  },
+  {
+    "page_index": 8,
+    "page_type": "content_3card",
+    "description": "内容页：标题 + 3个卡片（各含图+标题+正文），上下两行排列",
+    "source_slide": 8,
+    "slots": {
+      "slot.title1": {
+        "role": "页面标题",
+        "max_chars": 20,
+        "example": "清华学生工作的优良传统"
+      },
+      "slot.part1-title": {
+        "role": "卡片1标题",
+        "max_chars": 20,
+        "example": "蒋南翔：深入学生群体，关心点滴小事"
+      },
+      "slot.part1-text": {
+        "role": "卡片1正文",
+        "max_chars": 120,
+        "example": "20世纪60年代，为了改善学生的营养状况..."
+      },
+      "slot.part1-pic1": {
+        "role": "卡片1图片",
+        "type": "image"
+      },
+      "slot.part2-title": {
+        "role": "卡片2标题",
+        "max_chars": 20,
+        "example": "姚期智：躬耕教坛、潜心育人"
+      },
+      "slot.part2-text": {
+        "role": "卡片2正文",
+        "max_chars": 120,
+        "example": "姚期智认为想尽办法去培养一流学生..."
+      },
+      "slot.part2-pic1": {
+        "role": "卡片2图片",
+        "type": "image"
+      },
+      "slot.part3-title": {
+        "role": "卡片3标题",
+        "max_chars": 15,
+        "example": "清华辅导员成为与学生亦师亦友的存在"
+      },
+      "slot.part3-text": {
+        "role": "卡片3图片说明",
+        "max_chars": 30,
+        "example": "首批辅导员方惠坚和第二批辅导员张希伦与同学们在大礼堂的合影"
+      },
+      "slot.part3-pic1": {
+        "role": "卡片3图片1",
+        "type": "image"
+      },
+      "slot.part3-pic2": {
+        "role": "卡片3图片2",
+        "type": "image"
+      }
+    },
+    "locked": ["locked.rec1", "locked.subtitle1-bg", "locked.part1-title-bg", "locked.part3-title-bg", "locked.part2-rec", "slot.part3-rec"]
+  },
+  {
+    "page_index": 33,
+    "page_type": "content_4card",
+    "description": "内容页：标题 + 4个并排卡片（各含标题+正文）",
+    "source_slide": 33,
+    "slots": {
+      "slot.title1": {
+        "role": "页面标题",
+        "max_chars": 25,
+        "example": "班主任辅导员的工作要点（五）：强化工作协同"
+      },
+      "slot.part1-title": {
+        "role": "卡片1标题",
+        "max_chars": 12,
+        "example": "完善相关制度建设"
+      },
+      "slot.part1-text": {
+        "role": "卡片1正文",
+        "max_chars": 100,
+        "example": "能动系制定《班主任辅导员协同工作实施办法》"
+      },
+      "slot.part2-title": {
+        "role": "卡片2标题",
+        "max_chars": 12,
+        "example": "建立多样协同模式"
+      },
+      "slot.part2-text": {
+        "role": "卡片2正文",
+        "max_chars": 100,
+        "example": "生命学院、药学院、法学院等每年召开学生工作研讨会"
+      },
+      "slot.part3-title": {
+        "role": "卡片3标题",
+        "max_chars": 12,
+        "example": "加强关心重点同学"
+      },
+      "slot.part3-text": {
+        "role": "卡片3正文",
+        "max_chars": 100,
+        "example": "致理书院每学期分年级开展本科生年级大会"
+      },
+      "slot.part4-title": {
+        "role": "卡片4标题",
+        "max_chars": 12,
+        "example": "完善信息互通机制"
+      },
+      "slot.part4-text": {
+        "role": "卡片4正文",
+        "max_chars": 100,
+        "example": "交叉信息院上线OA系统学生工作月报功能"
+      }
+    },
+    "locked": ["locked.part1-bg", "locked.part2-bg", "locked.part3-bg", "locked.part4-bg"]
+  },
+  {
+    "page_index": 34,
+    "page_type": "content_4points",
+    "description": "内容页：标题 + 4个要点条目",
+    "source_slide": 34,
+    "slots": {
+      "slot.title1": {
+        "role": "页面标题",
+        "max_chars": 25,
+        "example": "班主任辅导员工作中需要注意的几个方面"
+      },
+      "slot.part1": {
+        "role": "要点1",
+        "max_chars": 60
+      },
+      "slot.part2": {
+        "role": "要点2",
+        "max_chars": 60
+      },
+      "slot.part3": {
+        "role": "要点3",
+        "max_chars": 60
+      },
+      "slot.part4": {
+        "role": "要点4",
+        "max_chars": 60
+      }
+    },
+    "locked": []
+  },
+  {
+    "page_index": 35,
+    "page_type": "ending",
+    "description": "结束页：校徽 + 谢谢",
+    "source_slide": 35,
+    "slots": {},
+    "locked": ["locked.logo", "locked.thanks"]
+  }
+]
